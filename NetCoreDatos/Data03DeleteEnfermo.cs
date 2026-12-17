@@ -14,7 +14,6 @@ namespace NetCoreDatos
         SqlDataReader reader;
         public Data03DeleteEnfermo()
         {
-            this.connectionString = @"";
             this.connectionString = @"Data Source=LOCALHOST\DEVELOPER;Initial Catalog=HOSPITAL;Persist Security Info=True;User ID=sa;Password=Admin123;Trust Server Certificate=True";
             this.cn = new SqlConnection(this.connectionString);
             this.com = new SqlCommand();
@@ -36,8 +35,6 @@ namespace NetCoreDatos
 
         public async Task ReadEnfermosAsync()
         {
-
-
             string sql = "SELECT * FROM ENFERMO";
             this.com.Connection = this.cn;
             this.com.CommandType = System.Data.CommandType.Text;
